@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+data/LFS_BC_*.csv.gz
+data/LFS_PUMF_codebook.csv
+figures/
