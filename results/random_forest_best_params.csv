@@ -1,0 +1,6 @@
+Hyperparameter,Search A (5-fold CV),Search B (separate months)
+n_estimators,400,100
+min_samples_leaf,1,2
+max_features,0.3,log2
+max_depth,30,None
+class_weight,balanced,None
