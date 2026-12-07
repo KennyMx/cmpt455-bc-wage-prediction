@@ -1,0 +1,6 @@
+Hyperparameter,Tuned (separate months)
+min_samples_leaf,40
+max_leaf_nodes,31
+max_iter,175
+learning_rate,0.03
+l2_regularization,1.0
