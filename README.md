@@ -1,6 +1,6 @@
 # Predicting High-Wage Employment in British Columbia
 
-**CMPT 459 Final Project**  
+**CMPT 455 Final Project**  
 **Contributors:** The Vinh Hong and Kenny Mustapha
 
 We use Statistics Canada's Labour Force Survey to predict whether a BC employee earns more than the median hourly wage of $32.78. We also compare clustering, outlier detection, and feature selection methods.
